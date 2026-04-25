@@ -1,3 +1,34 @@
+# Restaurant Agent API
+
+API de atendimento para venda de marmitex com:
+- FastAPI
+- LangGraph
+- SQLite + SQLAlchemy
+- Docker
+- Arquitetura em camadas
+- Fluxo conversacional por etapas
+
+
+## Objetivo
+Receber mensagens do cliente em um único endpoint POST e conduzir o fluxo:
+1. Atendimento
+2. Cardápio / Pedido
+3. Endereço + Telefone + CEP
+4. Confirmação
+5. Persistência em banco
+
+## Endpoint
+POST /api/v1/agent/input
+
+## Exemplo de request
+```json
+{
+  "session_id": "cliente-001",
+  "input": "Quero pedir uma marmita"
+}
+```
+
+
 ## Visão geral do projeto
 
 ### Fluxo do bot
