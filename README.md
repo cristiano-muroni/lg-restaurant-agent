@@ -33,6 +33,8 @@ Etapa 4 — Confirmação / Persistência
 ---
 
 ### Estrutura do projeto
+
+```
 restaurant-agent/
 ├── app/
 │   ├── api/
@@ -68,5 +70,6 @@ restaurant-agent/
 ├── Dockerfile
 ├── README.md
 └── requirements.txt
+```
 
 ---
