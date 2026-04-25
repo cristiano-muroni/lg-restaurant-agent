@@ -8,6 +8,15 @@ API de atendimento para venda de marmitex com:
 - Arquitetura em camadas
 - Fluxo conversacional por etapas
 
+Tecnologias:
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-005571.svg?style=for-the-badge&logo=fastapi" alt="FastAPI">
+  <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/google%20gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/langgraph-%231C3C3C.svg?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph">
+</p>
+
+
 
 ## Objetivo
 Receber mensagens do cliente em um único endpoint POST e conduzir o fluxo:
