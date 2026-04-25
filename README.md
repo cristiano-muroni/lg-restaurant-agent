@@ -1,4 +1,5 @@
 # Restaurant Agent API
+<img src="https://imgs.search.brave.com/i920YeHdKsjX0ca_zE10B51Haa-kDQii2MI9H04UzMI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9yZXNp/emUubGF0ZW5vZGUu/Y29tL2Nkbi1jZ2kv/aW1hZ2Uvd2lkdGg9/OTYwLGZvcm1hdD1h/dXRvLGZpdD1zY2Fs/ZS1kb3duL2h0dHBz/Oi8vY2RuLnByb2Qu/d2Vic2l0ZS1maWxl/cy5jb20vNjJjNDBl/NDUxM2RhMzIwYjYw/ZjMyOTQxLzY4YTZl/YThmMjBmM2IwODM4/M2QzNjdhZV82OGE2/ZGRiOTEzZTU3NmRk/NzRjOGI0MjQtMTc1/NTc2ODA4MTI4OS5q/cGVn" align="center">
 
 API de atendimento para venda de marmitex com:
 - FastAPI
