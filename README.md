@@ -22,7 +22,6 @@ Tecnologias:
 </p>
 
 
-
 ## Objetivo
 Receber mensagens do cliente em um único endpoint POST e conduzir o fluxo:
 1. Atendimento
